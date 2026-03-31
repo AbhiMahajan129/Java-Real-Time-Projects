@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: Mini-Project-01
+  datasource:
+    url: jdbc:h2:mem:abhiitdb
+    username: abhiit
+    password: abhiit
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto= update
+
+plan-api:
+  messages:
+    planSaveSucc: Plan Saved Successfully
+    planSaveFail: Plan Save Failed
+    planUpdateSucc: Plan Updated Successfully
+    planUpdateFail: Plan Failed to Update
+    planDeleteSucc: Plan Deleted Successfully
+    planDeleteFail: Plan Failed to Delete
+    planStatusChangeSucc: Plan Status Changed Successfully
+    planStatusChangeFail: Plan Status Change Failed
